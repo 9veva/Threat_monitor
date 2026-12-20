@@ -1,0 +1,74 @@
+{
+  "run_id": "191774a6b360",
+  "started_utc": "2026-12-20T18:39:37.441+00:00",
+  "mode": "demo",
+  "status": "ok",
+  "thresholds": {
+    "dns_60s": 10,
+    "cvss": 7.0,
+    "malicious": 3,
+    "abuse_score": 75
+  },
+  "Suricata": {
+    "events": 51,
+    "skipped": 0,
+    "read_error": false,
+    "dns_queries": 47,
+    "dns_peaks": {
+      "10.18.0.1": 16,
+      "10.18.0.2": 12,
+      "10.18.0.3": 8,
+      "10.18.0.4": 6,
+      "10.18.0.5": 3
+    },
+    "destinations": [
+      "203.0.113.45",
+      "9.9.9.9"
+    ]
+  },
+  "VirusTotal": {
+    "status": "example",
+    "checks": {
+      "203.0.113.45": {
+        "status": "example",
+        "malicious": 6
+      }
+    }
+  },
+  "AbuseIPDB": {
+    "status": "example",
+    "checks": {
+      "203.0.113.45": {
+        "status": "example",
+        "abuseConfidenceScore": 86,
+        "totalReports": 14
+      }
+    }
+  },
+  "alert_count": 4,
+  "alerts": [
+    {
+      "ip": "10.18.0.1",
+      "reason": "Частые DNS-запросы",
+      "peak_60s": 16
+    },
+    {
+      "ip": "10.18.0.2",
+      "reason": "Частые DNS-запросы",
+      "peak_60s": 12
+    },
+    {
+      "ip": "10.18.0.4",
+      "reason": "Высокая оценка CVSS",
+      "cvss": 7.8
+    },
+    {
+      "ip": "203.0.113.45",
+      "reason": "Подозрительная репутация IP",
+      "evidence": {
+        "VirusTotal": 6,
+        "AbuseIPDB": 86
+      }
+    }
+  ]
+}
