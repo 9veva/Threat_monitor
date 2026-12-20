@@ -1,0 +1,22 @@
+# Локальные настройки и секреты
+.env*
+!.env.example
+*.pem
+*.key
+
+# Локальные данные и результаты
+logs/
+*.log
+data/
+output/
+
+# Интерпретатор и инструменты
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
